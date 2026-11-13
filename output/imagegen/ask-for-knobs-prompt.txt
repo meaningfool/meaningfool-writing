@@ -1,0 +1,12 @@
+Use case: illustration-story
+Asset type: editorial illustration for an article titled Ask for knobs.
+Create a vertical editorial illustration, portrait 2:3, split into two stacked panels with generous empty space separating them. The panels depict before and after, but DO NOT write these words or any text. The same person appears in both panels seated at a small desk with a laptop, seen from the side.
+
+Top panel: the person types a short prompt, conveyed through posture without visible text. A single framed picture of a halftone dot pattern floats in front of them. A loop of burnt orange dots curves from that one picture back to the person's keyboard, forming a closed circle. The person leans in, slightly tired, waiting. Only one picture exists at a time; behind it, faint ghosts of earlier rejected pictures fade out.
+
+Bottom panel: the same person types a prompt, and between them and the pictures now stands a small hardware-like instrument with knobs, sliders and dials, like a synthesizer or mixing desk. The person's hand is on a slider. From the instrument, dozens of small halftone pictures fan out across the panel, each a slight variation of the others. A loop of burnt orange dots also curves from the instrument back to the person's keyboard.
+
+Style: halftone print, ink dots on warm off-white paper (#f4f3ee), black ink with a single accent of burnt orange (#b64b00) on the knobs and the loops. Risograph texture, generous empty space, calm and modest.
+Constraints: no text, no letters, no labels, no UI screenshots, no flowchart boxes or arrows. Picture frames are permitted as described.
+
+Generated using the built-in image generation tool. Follow-up edits removed three unwanted arrowheads while preserving the illustration.

@@ -1,0 +1,14 @@
+---
+title: "one at a time"
+config:
+  state:
+    rankSpacing: 190
+    nodeSpacing: 50
+---
+stateDiagram-v2
+  ask: ask for an image
+  one: inspect one result
+  bin: the bin
+  ask --> one: one image
+  one --> bin: not quite
+  bin --> ask: re-prompt

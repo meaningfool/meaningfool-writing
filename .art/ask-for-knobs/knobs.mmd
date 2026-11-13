@@ -1,0 +1,15 @@
+---
+title: "many at once"
+config:
+  state:
+    rankSpacing: 190
+    nodeSpacing: 50
+---
+stateDiagram-v2
+  ask: ask for a tool
+  knobs: turn the knobs
+  many: explore variations
+  ask --> knobs: Claude builds it
+  knobs --> many: hundreds
+  many --> knobs: turn, look, turn
+  knobs --> ask: fix the tool
