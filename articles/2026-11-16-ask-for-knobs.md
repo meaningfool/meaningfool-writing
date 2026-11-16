@@ -1,7 +1,8 @@
 ---
 title: "Ask for knobs"
-date: 2026-11-12
+date: 2026-11-16
 tags: ["ai", "design"]
+topics: ["ai-agents"]
 ---
 
 # Ask for knobs
