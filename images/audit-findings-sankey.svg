@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 596" width="980" height="596" role="img" aria-labelledby="sa2-title sa2-desc">
+  <title id="sa2-title">Turning an audit into guardrails</title>
+  <desc id="sa2-desc">Two-column Sankey diagram sized by the 665 audit instances found across 33 problem classes. 650 instances (97.7%) were caught by permanent automated checks: 387 dead-code and config items (5 classes), 225 static linting violations (12 classes), 27 behavioral and runner test gaps (4 classes), and 11 property-based and type gaps (3 classes). Only 15 isolated spots (2.3%, 9 problem classes) were left unchecked and fixed by hand.</desc>
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .ink { fill: #2A2724; }
+      .muted { fill: #5E5850; }
+      .quiet { fill: #787168; }
+      .accent { fill: #B84B14; }
+      .it { font-style: italic; }
+      .end { text-anchor: end; }
+      .mid { text-anchor: middle; }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect width="980" height="596" fill="#F5F3EE"/>
+
+  <!-- title block -->
+  <text x="52" y="72" class="serif ink" font-size="34" letter-spacing="0.3">Turning an audit into guardrails</text>
+  <text x="52" y="102" class="serif it muted" font-size="16">650 of 665 audit instances caught by automated checks, 15 isolated spots fixed by hand</text>
+  <line x1="52" y1="122" x2="928" y2="122" stroke="#2A2724" stroke-width="1.2"/>
+
+  <!-- column headers -->
+  <text x="197" y="156" class="serif ink mid" font-size="16">Audit baseline</text>
+  <text x="539" y="156" class="serif ink mid" font-size="16">Where they landed</text>
+
+  <!-- FLOW RIBBONS (exact proportional to 665 instances; 280px total: 163, 95, 11, 5 | 6) -->
+  <!-- 1. Dead-code & config (387 = 163px): src 224..387 -> dst 176..339 -->
+  <path d="M 210,224 C 368,224 368,176 526,176 L 526,339 C 368,339 368,387 210,387 Z" fill="#B84B14" fill-opacity="0.24"/>
+  <!-- 2. Static linting (225 = 95px): src 387..482 -> dst 351..446 -->
+  <path d="M 210,387 C 368,387 368,351 526,351 L 526,446 C 368,446 368,482 210,482 Z" fill="#CF6728" fill-opacity="0.23"/>
+  <!-- 3. Behavioral & runner tests (27 = 11px): src 482..493 -> dst 460..471 -->
+  <path d="M 210,482 C 368,482 368,460 526,460 L 526,471 C 368,471 368,493 210,493 Z" fill="#DF8642" fill-opacity="0.28"/>
+  <!-- 4. Property-based & type checks (11 = 5px): src 493..498 -> dst 502..507 -->
+  <path d="M 210,493 C 368,493 368,502 526,502 L 526,507 C 368,507 368,498 210,498 Z" fill="#EBA96B" fill-opacity="0.34"/>
+  <!-- 5. Left unchecked (15 = 6px): src 498..504 -> dst 546..552 -->
+  <path d="M 210,498 C 368,498 368,546 526,546 L 526,552 C 368,552 368,504 210,504 Z" fill="#8C8478" fill-opacity="0.20"/>
+
+  <!-- Subtle edge hairlines -->
+  <g fill="none" stroke-width="0.7" stroke-opacity="0.38">
+    <path d="M 210,224 C 368,224 368,176 526,176" stroke="#B84B14"/>
+    <path d="M 210,387 C 368,387 368,339 526,339" stroke="#B84B14"/>
+    <path d="M 210,387 C 368,387 368,351 526,351" stroke="#CF6728"/>
+    <path d="M 210,482 C 368,482 368,446 526,446" stroke="#CF6728"/>
+    <path d="M 210,482 C 368,482 368,460 526,460" stroke="#DF8642"/>
+    <path d="M 210,493 C 368,493 368,471 526,471" stroke="#DF8642"/>
+    <path d="M 210,493 C 368,493 368,502 526,502" stroke="#D18E4F"/>
+    <path d="M 210,498 C 368,498 368,507 526,507" stroke="#D18E4F"/>
+    <path d="M 210,498 C 368,498 368,546 526,546" stroke="#9B9387" stroke-dasharray="4 3"/>
+    <path d="M 210,504 C 368,504 368,552 526,552" stroke="#9B9387" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- LEFT COLUMN: single bar (665 instances across 33 classes) -->
+  <rect x="187" y="227" width="26" height="280" fill="#E3DED3"/>
+  <rect x="184" y="224" width="26" height="280" fill="#2A2724"/>
+
+  <text x="168" y="356" class="serif ink end" font-size="38">665</text>
+  <text x="168" y="380" class="serif ink end" font-size="16">audit instances</text>
+  <text x="168" y="400" class="serif it muted end" font-size="12.5">across 33 problem classes</text>
+
+  <!-- Divider between automated (650 / 98%) and unchecked (15 / 2%) -->
+  <line x1="526" y1="527" x2="928" y2="527" stroke="#CFC8BA" stroke-width="1" stroke-dasharray="2 4"/>
+
+  <!-- RIGHT COLUMN: sized proportionally to instance counts -->
+  <!-- 1. Dead-code & config (387 instances, 5 classes) -->
+  <rect x="529" y="179" width="26" height="163" fill="#E3DED3"/>
+  <rect x="526" y="176" width="26" height="163" fill="#B84B14"/>
+  <text x="568" y="253" class="serif ink" font-size="17"><tspan font-weight="bold" fill="#B84B14">387</tspan>  Dead-code &amp; config</text>
+  <text x="568" y="273" class="serif it muted" font-size="12.5">5 classes · Knip, test-only exports, stale tsconfigs</text>
+
+  <!-- 2. Static linting (225 instances, 12 classes) -->
+  <rect x="529" y="354" width="26" height="95" fill="#E3DED3"/>
+  <rect x="526" y="351" width="26" height="95" fill="#CF6728"/>
+  <text x="568" y="394" class="serif ink" font-size="17"><tspan font-weight="bold" fill="#B84B14">225</tspan>  Static linting</text>
+  <text x="568" y="414" class="serif it muted" font-size="12.5">12 classes · mocks, sleeps, weak assertions, shims</text>
+
+  <!-- 3. Behavioral & runner tests (27 instances, 4 classes) -->
+  <rect x="529" y="463" width="26" height="11" fill="#E3DED3"/>
+  <rect x="526" y="460" width="26" height="11" fill="#DF8642"/>
+  <text x="568" y="465" class="serif ink" font-size="15.5"><tspan font-weight="bold" fill="#B84B14">27</tspan>  Behavioral &amp; runner tests</text>
+  <text x="568" y="481" class="serif it muted" font-size="12">4 classes · judge regression tests, E2E errors, fence tests</text>
+
+  <!-- 4. Property-based & type checks (11 instances, 3 classes) -->
+  <rect x="529" y="505" width="26" height="5" fill="#E3DED3"/>
+  <rect x="526" y="502" width="26" height="5" fill="#EBA96B"/>
+  <text x="568" y="505" class="serif ink" font-size="15.5"><tspan font-weight="bold" fill="#B84B14">11</tspan>  Property-based &amp; type checks</text>
+  <text x="568" y="520" class="serif it muted" font-size="12">3 classes · union exhaustiveness, missing invariants</text>
+
+  <!-- 5. Left unchecked (15 isolated spots, 9 classes) -->
+  <rect x="526" y="546" width="26" height="6" fill="#ECE7DC" stroke="#9B9387" stroke-width="1.2"/>
+  <text x="568" y="551" class="serif quiet" font-size="16"><tspan font-weight="bold">15</tspan>  Left unchecked <tspan class="it" font-size="13">· 2.3%</tspan></text>
+  <text x="568" y="568" class="serif it quiet" font-size="12">9 isolated one-off classes · fixed by hand</text>
+</svg>

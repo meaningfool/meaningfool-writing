@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 580" width="1040" height="580" role="img" aria-labelledby="vs-title vs-desc">
+  <title id="vs-title">The automated check stack</title>
+  <desc id="vs-desc">How automated code checks fit together: two independent tracks, each with its own vertical axis, plus two transversal techniques. Code analysis runs from deterministic (bottom) to judgment (top): type checking, static analysis, semantic linting. Behavioral testing runs from isolated (bottom) to full system (top): unit, integration, and E2E tests. Property-based testing spans unit and integration tests, and E2E tests less often. Mutation testing spans unit and integration tests.</desc>
+  <defs>
+    <pattern id="vs-dots-dense" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="0.8" fill="#A99F8F"/>
+    </pattern>
+    <pattern id="vs-dots-sparse" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#B5AC9D"/>
+    </pattern>
+    <pattern id="vs-dots-accent" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="0.8" fill="#C4571B" fill-opacity="0.32"/>
+    </pattern>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .ink { fill: #2A2724; }
+      .muted { fill: #5E5850; }
+      .accent { fill: #C4571B; }
+      .it { font-style: italic; }
+      .mid { text-anchor: middle; }
+      .halo-dense { paint-order: stroke; stroke: #F3F0E9; stroke-width: 5px; stroke-linejoin: round; }
+      .halo-sparse { paint-order: stroke; stroke: #F7F5F0; stroke-width: 5px; stroke-linejoin: round; }
+      .halo-accent { paint-order: stroke; stroke: #F3E1D2; stroke-width: 5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1040" height="580" fill="#F5F3EE"/>
+
+  <!-- title block -->
+  <text x="52" y="86" class="serif ink" font-size="42" letter-spacing="0.5">The automated check stack</text>
+  <text x="52" y="120" class="serif it" font-size="18" fill="#4A4540" letter-spacing="0.3">how I think about automated checks</text>
+  <line x1="52" y1="146" x2="988" y2="146" stroke="#2A2724" stroke-width="1.2"/>
+
+  <!-- column headers -->
+  <text x="252" y="194" class="serif ink mid" font-size="21">Code analysis</text>
+  <text x="252" y="216" class="serif it muted mid" font-size="13.5">inspect code without running it</text>
+
+  <text x="616" y="194" class="serif ink mid" font-size="21">Behavioral testing</text>
+  <text x="616" y="216" class="serif it muted mid" font-size="13.5">run the code</text>
+
+  <text x="861" y="194" class="serif it accent mid" font-size="20">Transversal techniques</text>
+  <text x="861" y="216" class="serif it muted mid" font-size="13.5">cut across behavioral tests</text>
+
+  <!-- column divider cleanly separating the two independent tracks -->
+  <line x1="400" y1="170" x2="400" y2="536" stroke="#CFC8BA" stroke-width="1.2"/>
+
+  <!-- Track 1 dotted row guides (connecting Track 1 scale cleanly to Code analysis) -->
+  <g stroke="#C4BCAD" stroke-width="1" stroke-dasharray="1.5 4">
+    <line x1="66" y1="244" x2="136" y2="244"/>
+    <line x1="66" y1="332" x2="136" y2="332"/>
+    <line x1="66" y1="420" x2="136" y2="420"/>
+    <line x1="66" y1="508" x2="136" y2="508"/>
+  </g>
+
+  <!-- Track 1 scale: deterministic (bottom) to judgment (top) -->
+  <text x="52" y="232" class="serif it ink" font-size="13.5">judgment</text>
+  <rect x="52" y="244" width="10" height="88" fill="#ECE7DC"/>
+  <rect x="52" y="332" width="10" height="88" fill="#9C9485"/>
+  <rect x="52" y="420" width="10" height="88" fill="#2A2724"/>
+  <rect x="52" y="244" width="10" height="264" fill="none" stroke="#2A2724" stroke-width="1"/>
+  <text x="52" y="532" class="serif it ink" font-size="13.5">deterministic</text>
+
+  <!-- STACK 1: Code analysis -->
+  <rect x="140" y="248" width="232" height="264" fill="#E3DED3"/>
+  <rect x="136" y="244" width="232" height="88" fill="#FCFBF8"/>
+  <rect x="136" y="332" width="232" height="88" fill="#F7F5F0"/>
+  <rect x="136" y="332" width="232" height="88" fill="url(#vs-dots-sparse)"/>
+  <rect x="136" y="420" width="232" height="88" fill="#F3F0E9"/>
+  <rect x="136" y="420" width="232" height="88" fill="url(#vs-dots-dense)"/>
+  <rect x="136" y="244" width="232" height="264" fill="none" stroke="#2A2724" stroke-width="1.4"/>
+  <line x1="136" y1="332" x2="368" y2="332" stroke="#2A2724" stroke-width="1.2"/>
+  <line x1="136" y1="420" x2="368" y2="420" stroke="#2A2724" stroke-width="1.2"/>
+
+  <text x="252" y="282" class="serif ink mid" font-size="17.5">Semantic linting</text>
+  <text x="252" y="302" class="serif it muted mid" font-size="12.5">AI decision models</text>
+  <text x="252" y="370" class="serif ink mid halo-sparse" font-size="17.5">Static analysis</text>
+  <text x="252" y="390" class="serif it muted mid halo-sparse" font-size="12.5">linting &amp; dead-code checks</text>
+  <text x="252" y="470" class="serif ink mid halo-dense" font-size="17.5">Type checking</text>
+
+  <!-- Track 2 dotted row guides (connecting Track 2 scale across Behavioral testing and transversal techniques) -->
+  <g stroke="#C4BCAD" stroke-width="1" stroke-dasharray="1.5 4">
+    <line x1="442" y1="244" x2="984" y2="244"/>
+    <line x1="442" y1="332" x2="984" y2="332"/>
+    <line x1="442" y1="420" x2="984" y2="420"/>
+    <line x1="442" y1="508" x2="984" y2="508"/>
+  </g>
+
+  <!-- Track 2 scale: isolated (bottom) to full system (top) -->
+  <text x="428" y="232" class="serif it ink" font-size="13.5">full system</text>
+  <rect x="428" y="244" width="10" height="88" fill="#ECE7DC"/>
+  <rect x="428" y="332" width="10" height="88" fill="#9C9485"/>
+  <rect x="428" y="420" width="10" height="88" fill="#2A2724"/>
+  <rect x="428" y="244" width="10" height="264" fill="none" stroke="#2A2724" stroke-width="1"/>
+  <text x="428" y="532" class="serif it ink" font-size="13.5">isolated</text>
+
+  <!-- STACK 2: Behavioral testing -->
+  <rect x="516" y="248" width="208" height="264" fill="#E3DED3"/>
+  <rect x="512" y="244" width="208" height="88" fill="#FCFBF8"/>
+  <rect x="512" y="332" width="208" height="88" fill="#F7F5F0"/>
+  <rect x="512" y="332" width="208" height="88" fill="url(#vs-dots-sparse)"/>
+  <rect x="512" y="420" width="208" height="88" fill="#F3F0E9"/>
+  <rect x="512" y="420" width="208" height="88" fill="url(#vs-dots-dense)"/>
+  <rect x="512" y="244" width="208" height="264" fill="none" stroke="#2A2724" stroke-width="1.4"/>
+  <line x1="512" y1="332" x2="720" y2="332" stroke="#2A2724" stroke-width="1.2"/>
+  <line x1="512" y1="420" x2="720" y2="420" stroke="#2A2724" stroke-width="1.2"/>
+
+  <text x="616" y="294" class="serif ink mid" font-size="17.5">E2E tests</text>
+  <text x="616" y="382" class="serif ink mid halo-sparse" font-size="17.5">Integration tests</text>
+  <text x="616" y="470" class="serif ink mid halo-dense" font-size="17.5">Unit tests</text>
+
+  <!-- TRANSVERSAL 1: Property-based testing (unit + integration, E2E less often) -->
+  <rect x="738" y="244" width="120" height="88" fill="#F7ECE2" stroke="#C4571B" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="798" y="293" class="serif it accent mid" font-size="13.5">less often</text>
+
+  <rect x="742" y="336" width="120" height="176" fill="#E3DED3"/>
+  <rect x="738" y="332" width="120" height="176" fill="#F3E1D2"/>
+  <rect x="738" y="332" width="120" height="176" fill="url(#vs-dots-accent)"/>
+  <rect x="738" y="332" width="120" height="176" fill="none" stroke="#C4571B" stroke-width="1.4"/>
+  <circle cx="798" cy="370" r="4.5" fill="#C4571B"/>
+  <text x="798" y="400" class="serif ink mid halo-accent" font-size="15.5">Property-</text>
+  <text x="798" y="419" class="serif ink mid halo-accent" font-size="15.5">based testing</text>
+  <text x="798" y="444" class="serif it muted mid halo-accent" font-size="12.5">random inputs</text>
+  <text x="798" y="461" class="serif it muted mid halo-accent" font-size="12.5">&amp; invariants</text>
+
+  <!-- TRANSVERSAL 2: Mutation testing (unit + integration) -->
+  <rect x="872" y="336" width="116" height="176" fill="#E3DED3"/>
+  <rect x="868" y="332" width="116" height="176" fill="#F3E1D2"/>
+  <rect x="868" y="332" width="116" height="176" fill="url(#vs-dots-accent)"/>
+  <rect x="868" y="332" width="116" height="176" fill="none" stroke="#C4571B" stroke-width="1.4"/>
+  <circle cx="926" cy="380" r="4.5" fill="#C4571B"/>
+  <text x="926" y="410" class="serif ink mid halo-accent" font-size="15.5">Mutation</text>
+  <text x="926" y="429" class="serif ink mid halo-accent" font-size="15.5">testing</text>
+  <text x="926" y="454" class="serif it muted mid halo-accent" font-size="12.5">tests the tests</text>
+</svg>
