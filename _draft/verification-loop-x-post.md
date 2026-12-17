@@ -35,9 +35,9 @@ In the process I learned about testing techniques I did not know before, like pr
 ## First reply
 
 ```text
+Full article with my updated map of the automated check stack: https://meaningfool.net/articles/getting-my-codebase-to-govern-itself/
+
 Lauren Tan's AI Engineer talk, "All Code Is Slop (Except Mine)": https://www.youtube.com/watch?v=O_zcc6Xl12g
 
-Her post on pushing agent judgment into determinism: https://x.com/poteto/status/2130046873268334977
-
-Full article with my updated map of the automated check stack: https://meaningfool.net/articles/getting-my-codebase-to-govern-itself/
+VoiceFlare on GitHub: https://github.com/meaningfool/voiceflare
 ```
