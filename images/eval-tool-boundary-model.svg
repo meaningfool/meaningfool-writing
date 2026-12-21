@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310" role="img" aria-labelledby="bm-title bm-desc">
+  <title id="bm-title">The boundary model applied to the evals tool</title>
+  <desc id="bm-desc">Minimal boundary model map of an evals tool. On the left, consumer Me connects across the terracotta boundary line through two interfaces, CLI (solid) and Web UI (dashed), into the provider Eval runner. Inside Eval runner, capabilities Register model and Run benchmark connect to resources Benchmark, Dataset, and Run.</desc>
+  <defs>
+    <pattern id="bm-dots-sparse" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.8" fill="#B5AC9D"/>
+    </pattern>
+    <pattern id="bm-dots-accent" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="0.8" fill="#C4571B" fill-opacity="0.28"/>
+    </pattern>
+    <marker id="bm-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 7,4 L 0,7 Z" fill="#2A2724"/>
+    </marker>
+    <marker id="bm-arrow-muted" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0,1 L 7,4 L 0,7 Z" fill="#8C7E70"/>
+    </marker>
+    <style>
+      .serif { font-family: Georgia, 'Times New Roman', serif; }
+      .mono { font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .ink { fill: #2A2724; }
+      .muted { fill: #5E5850; }
+      .accent { fill: #C4571B; }
+      .accent-dark { fill: #8E3B0E; }
+      .mid { text-anchor: middle; }
+      .halo-res { paint-order: stroke; stroke: #F3F0E9; stroke-width: 5px; stroke-linejoin: round; }
+      .halo-accent { paint-order: stroke; stroke: #F3E1D2; stroke-width: 5px; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect width="920" height="310" fill="#F5F3EE"/>
+
+  <!-- top backtick-style concept tags -->
+  <!-- consumer -->
+  <rect x="62" y="26" width="84" height="22" rx="4" fill="#ECE7DC" stroke="#D4CEC0" stroke-width="1"/>
+  <text x="104" y="41" class="mono ink mid" font-size="12">consumer</text>
+
+  <!-- boundary -->
+  <rect x="256" y="26" width="84" height="22" rx="4" fill="#F3E1D2" stroke="#C4571B" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="298" y="41" class="mono accent-dark mid" font-size="12">boundary</text>
+
+  <!-- provider + name -->
+  <rect x="508" y="26" width="84" height="22" rx="4" fill="#ECE7DC" stroke="#D4CEC0" stroke-width="1"/>
+  <text x="550" y="41" class="mono ink mid" font-size="12">provider</text>
+  <text x="604" y="42" class="serif ink" font-size="16">Eval runner</text>
+
+  <!-- PROVIDER BOX (terracotta boundary forms the left edge) -->
+  <rect x="302" y="66" width="576" height="212" fill="#E3DED3"/>
+  <rect x="298" y="62" width="576" height="212" fill="#F9F7F2"/>
+  <path d="M 298,62 L 874,62 L 874,274 L 298,274" fill="none" stroke="#2A2724" stroke-width="1.4"/>
+
+  <!-- BOUNDARY LINE (cleanly broken behind the interface tag) -->
+  <line x1="298" y1="60" x2="298" y2="76" stroke="#C4571B" stroke-width="3.8"/>
+  <line x1="298" y1="104" x2="298" y2="276" stroke="#C4571B" stroke-width="3.8"/>
+
+  <!-- CONSUMER CARD -->
+  <rect x="48" y="138" width="120" height="64" fill="#E3DED3"/>
+  <rect x="44" y="134" width="120" height="64" fill="#FCFBF8" stroke="#2A2724" stroke-width="1.4"/>
+  <text x="104" y="172" class="serif ink mid" font-size="18">Me</text>
+
+  <!-- WIRES: Consumer -> Interfaces -->
+  <path d="M 164,158 C 202,158 208,140 242,140" fill="none" stroke="#2A2724" stroke-width="1.4" marker-end="url(#bm-arrow)"/>
+  <path d="M 164,174 C 202,174 208,210 242,210" fill="none" stroke="#8C7E70" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#bm-arrow-muted)"/>
+
+  <!-- INTERFACE TAG -->
+  <rect x="255" y="79" width="86" height="21" rx="4" fill="#F3E1D2" stroke="#C4571B" stroke-opacity="0.38" stroke-width="1"/>
+  <text x="298" y="93" class="mono accent-dark mid" font-size="11.5">interfaces</text>
+
+  <!-- Interface 1: CLI -->
+  <rect x="250" y="120" width="104" height="44" fill="#E3DED3"/>
+  <rect x="246" y="116" width="104" height="44" fill="#F3E1D2"/>
+  <rect x="246" y="116" width="104" height="44" fill="url(#bm-dots-accent)"/>
+  <rect x="246" y="116" width="104" height="44" fill="none" stroke="#C4571B" stroke-width="1.4"/>
+  <text x="298" y="143" class="serif ink mid halo-accent" font-size="16">CLI</text>
+
+  <!-- Interface 2: Web UI -->
+  <rect x="246" y="188" width="104" height="44" fill="#F7ECE2" stroke="#C4571B" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="298" y="215" class="serif muted mid" font-size="15.5">Web UI</text>
+
+  <!-- WIRES: Interfaces -> Capabilities -->
+  <path d="M 350,136 C 374,136 376,144 398,144" fill="none" stroke="#2A2724" stroke-width="1.35" marker-end="url(#bm-arrow)"/>
+  <path d="M 350,144 C 374,144 374,212 398,212" fill="none" stroke="#2A2724" stroke-width="1.35" marker-end="url(#bm-arrow)"/>
+  <path d="M 350,210 C 374,210 376,222 398,222" fill="none" stroke="#8C7E70" stroke-width="1.15" stroke-dasharray="5 4" marker-end="url(#bm-arrow-muted)"/>
+
+  <!-- CAPABILITIES -->
+  <rect x="442" y="79" width="104" height="21" rx="4" fill="#ECE7DC" stroke="#D4CEC0" stroke-width="1"/>
+  <text x="494" y="93" class="mono muted mid" font-size="11.5">capabilities</text>
+
+  <rect x="404" y="124" width="188" height="46" fill="#E3DED3"/>
+  <rect x="400" y="120" width="188" height="46" fill="#FCFBF8" stroke="#2A2724" stroke-width="1.25"/>
+  <text x="494" y="148" class="serif ink mid" font-size="16">Register model</text>
+
+  <rect x="404" y="198" width="188" height="46" fill="#E3DED3"/>
+  <rect x="400" y="194" width="188" height="46" fill="#FCFBF8" stroke="#2A2724" stroke-width="1.25"/>
+  <text x="494" y="222" class="serif ink mid" font-size="16">Run benchmark</text>
+
+  <!-- WIRES: Capabilities -> Resources (clean, unlabeled) -->
+  <path d="M 588,143 C 624,143 630,132 664,132" fill="none" stroke="#2A2724" stroke-width="1.3" marker-end="url(#bm-arrow)"/>
+  <path d="M 588,211 C 624,211 630,186 664,186" fill="none" stroke="#2A2724" stroke-width="1.3" marker-end="url(#bm-arrow)"/>
+  <path d="M 588,223 C 624,223 630,240 664,240" fill="none" stroke="#2A2724" stroke-width="1.3" marker-end="url(#bm-arrow)"/>
+
+  <!-- RESOURCES -->
+  <rect x="714" y="79" width="88" height="21" rx="4" fill="#ECE7DC" stroke="#D4CEC0" stroke-width="1"/>
+  <text x="758" y="93" class="mono muted mid" font-size="11.5">resources</text>
+
+  <rect x="668" y="112" width="180" height="40" fill="#F3F0E9"/>
+  <rect x="668" y="112" width="180" height="40" fill="url(#bm-dots-sparse)"/>
+  <rect x="668" y="112" width="180" height="40" fill="none" stroke="#2A2724" stroke-width="1.25"/>
+  <text x="758" y="137" class="serif ink mid halo-res" font-size="15.5">Benchmark</text>
+
+  <rect x="668" y="166" width="180" height="40" fill="#F3F0E9"/>
+  <rect x="668" y="166" width="180" height="40" fill="url(#bm-dots-sparse)"/>
+  <rect x="668" y="166" width="180" height="40" fill="none" stroke="#2A2724" stroke-width="1.25"/>
+  <text x="758" y="191" class="serif ink mid halo-res" font-size="15.5">Dataset</text>
+
+  <rect x="668" y="220" width="180" height="40" fill="#F3F0E9"/>
+  <rect x="668" y="220" width="180" height="40" fill="url(#bm-dots-sparse)"/>
+  <rect x="668" y="220" width="180" height="40" fill="none" stroke="#2A2724" stroke-width="1.25"/>
+  <text x="758" y="245" class="serif ink mid halo-res" font-size="15.5">Run</text>
+</svg>
